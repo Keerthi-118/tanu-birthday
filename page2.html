@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Song 💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffd1dc 0%, #ffb6c1 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Floating musical notes */
+        .note {
+            position: absolute;
+            font-size: 40px;
+            animation: float-notes 10s ease-in-out infinite;
+            opacity: 0.5;
+        }
+
+        .note:nth-child(1) { left: 15%; animation-delay: 0s; }
+        .note:nth-child(2) { left: 30%; animation-delay: 2s; }
+        .note:nth-child(3) { left: 50%; animation-delay: 4s; }
+        .note:nth-child(4) { left: 70%; animation-delay: 1s; }
+        .note:nth-child(5) { left: 85%; animation-delay: 3s; }
+
+        @keyframes float-notes {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.5;
+            }
+            90% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 60px 50px;
+            max-width: 700px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 2.8em;
+            background: linear-gradient(135deg, #ff6b9d, #c94b4b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .subtitle {
+            font-size: 1.4em;
+            color: #666;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .music-emoji {
+            font-size: 4em;
+            margin: 20px 0;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0) rotate(-10deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+            }
+        }
+
+        .spotify-container {
+            margin: 40px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #fff5f7 0%, #ffe8ec 100%);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(255, 107, 157, 0.2);
+        }
+
+        iframe {
+            border-radius: 12px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .message {
+            font-size: 1.2em;
+            color: #555;
+            line-height: 2;
+            margin: 30px 0;
+            font-style: italic;
+        }
+
+        .navigation {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-button {
+            background: linear-gradient(135deg, #ff6b9d, #c94b4b);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 157, 0.4);
+            text-decoration: none;
+            display: inline-block;
+            font-style: italic;
+        }
+
+        .nav-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.6);
+        }
+
+        .page-indicator {
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+
+        .dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ddd;
+        }
+
+        .dot.active {
+            background: #ff6b9d;
+            transform: scale(1.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating musical notes -->
+    <div class="note">🎵</div>
+    <div class="note">🎶</div>
+    <div class="note">🎵</div>
+    <div class="note">🎶</div>
+    <div class="note">🎵</div>
+
+    <div class="container">
+        <h1>A Song For You 💕</h1>
+        
+        <div class="subtitle">This song reminds me of us...</div>
+
+        <div class="music-emoji">🎧</div>
+
+        <div class="spotify-container">
+            <iframe 
+                style="border-radius:12px" 
+                src="https://open.spotify.com/embed/track/1dGr1c8CrMLDpV6mPbImSI?utm_source=generator" 
+                width="100%" 
+                height="352" 
+                frameBorder="0" 
+                allowfullscreen="" 
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="message">
+            "Lover" by Taylor Swift<br>
+            A song that captures the softness and beauty of what we share 🤍✨
+        </div>
+
+        <div class="navigation">
+            <a href="index.html" class="nav-button">← Previous</a>
+            <a href="page3.html" class="nav-button">Next Page →</a>
+        </div>
+
+        <div class="page-indicator">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot active"></div>
+                <div class="dot"></div>
+            </div>
+            Page 2 of 3
+        </div>
+    </div>
+
+    <script>
+        // Create more floating notes dynamically
+        function createNotes() {
+            const noteEmojis = ['🎵', '🎶', '🎼', '♪', '♫'];
+            for (let i = 0; i < 20; i++) {
+                const note = document.createElement('div');
+                note.className = 'note';
+                note.textContent = noteEmojis[Math.floor(Math.random() * noteEmojis.length)];
+                note.style.left = Math.random() * 100 + '%';
+                note.style.animationDelay = Math.random() * 10 + 's';
+                note.style.animationDuration = (Math.random() * 5 + 8) + 's';
+                note.style.fontSize = (Math.random() * 30 + 25) + 'px';
+                document.body.appendChild(note);
+            }
+        }
+
+        window.addEventListener('load', createNotes);
+    </script>
+</body>
+</html>
